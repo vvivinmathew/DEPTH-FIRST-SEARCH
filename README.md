@@ -1,6 +1,6 @@
 # BREADTH-FIRST-SEARCH
 <h1>ExpNo 3 : Implement Breadth First Search Traversal of a Graph</h1> 
-<h3>Name: vivin mathew v V</h3>
+<h3>Name: vivin mathew v </h3>
 <h3>Register Number: 212224040367 </h3>
   
 <H3>Aim:</H3>
